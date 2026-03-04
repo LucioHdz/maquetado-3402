@@ -1,0 +1,73 @@
+
+
+body{
+    display:flex;
+    justify-content: center;
+    background-color: #bfbfbf;
+    align-items: center;
+    height: 100vh;
+}
+
+.formulario{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    font-family: sans-serif;
+    align-items: center;
+    width: 300px;
+    border-radius: 6px;
+}
+
+.formulario div i{
+    font-size: 50px;
+    text-align: center;
+    color: rgb(0, 4, 67);
+}
+
+input{
+    padding: 2px;
+    width: 100%;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #000;
+    text-align: center;
+}
+input:focus{
+    border-bottom: 2px solid #0022ff;
+    text-align: start;
+}
+
+.area-botones{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+.area-botones button{
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.5s ease-in-out;
+}
+
+.area-botones button:hover{
+    transform: scale(1.1);
+    text-decoration: underline;
+    cursor: pointer;
+    /* transform: rotateZ(180deg); */
+}
+
+.area-botones button[type="reset"]{
+    background-color: transparent;
+    border: none;
+}
+.area-botones button[type="submit"]{
+    background-color: #0022ff;
+    color: white;
+    border: none;
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.7);
+    padding: 8px 4px;
+    border-radius: 2px;
+    width: 60%;
+}
